@@ -63,6 +63,20 @@ I enjoy developing responsive websites, exploring modern interfaces and creating
   />
 </div>
 
+
+---
+
+## Contribution Snake
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/tendtudo810-prog/tendtudo810-prog/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</div>
+
+
 ---
 
 ## Featured Projects
