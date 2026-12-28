@@ -20,7 +20,7 @@ I enjoy developing responsive websites, exploring modern interfaces and creating
 
 ### Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,flask,mysql" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,mysql" />
 </p>
 
 ### 3D & Creative
@@ -46,7 +46,7 @@ I enjoy developing responsive websites, exploring modern interfaces and creating
 
   <img
     height="180em"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=tendtudo810-prog&layout=compact&theme=transparent&title_color=C9A45C&text_color=FFFFFF&border_color=C9A45C"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=tendtudo810-prog&layout=compact&theme=transparent&title_color=C9A45C&text_color=FFFFFF&border_color=C9A45C&hide=Python"
     alt="Top Languages"
   />
 </div>
