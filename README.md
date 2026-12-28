@@ -45,6 +45,18 @@ I enjoy developing responsive websites, exploring modern interfaces and creating
 
 ---
 
+## Contribution Activity
+
+<div align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=tendtudo810-prog&bg_color=0D1117&color=FFFFFF&line=C9A45C&point=C9A45C&area=true&hide_border=true&custom_title=Contribution%20Activity"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
+</div>
+
+---
+
 ## Featured Projects
 
 ### 🏡 Arino Imóveis
