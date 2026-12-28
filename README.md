@@ -38,9 +38,17 @@ I enjoy developing responsive websites, exploring modern interfaces and creating
 ## GitHub Statistics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=tendtudo810-prog&show_icons=true&theme=transparent&title_color=C9A45C&icon_color=C9A45C&text_color=FFFFFF&border_color=C9A45C&hide_border=false" />
+  <img
+    height="180em"
+    src="https://github-stats-extended.vercel.app/api?username=tendtudo810-prog&show_icons=true&theme=transparent&title_color=C9A45C&icon_color=C9A45C&text_color=FFFFFF&border_color=C9A45C"
+    alt="GitHub Statistics"
+  />
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tendtudo810-prog&layout=compact&theme=transparent&title_color=C9A45C&text_color=FFFFFF&border_color=C9A45C" />
+  <img
+    height="180em"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=tendtudo810-prog&layout=compact&theme=transparent&title_color=C9A45C&text_color=FFFFFF&border_color=C9A45C"
+    alt="Top Languages"
+  />
 </div>
 
 ---
