@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/Banner%20minimalista%20dourado%20com%20monograma%20e%20tipografia%20premium%20%281%29.png" width="100%" alt="Gabriel Aquiles">
+  <img src="./assets/Portf%C3%B3lio%20Criativo%20em%20Preto%20e%20Dourado.png" width="100%" alt="Gabriel Aquiles">
 </div>
 
 ## About Me
