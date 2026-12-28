@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/Portf%C3%B3lio%20Criativo%20em%20Preto%20e%20Dourado.png" width="100%" alt="Gabriel Aquiles">
+  <img src="./assets/github-banner.gif" width="100%" alt="Gabriel Aquiles - Front-End Developer & 3D Artist">
 </div>
 
 ## About Me
