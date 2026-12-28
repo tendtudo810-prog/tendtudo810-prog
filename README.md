@@ -61,3 +61,19 @@ A custom error page focused on interface design and front-end development.
 My personal portfolio showcasing projects in Front-End Development, 3D Art and Video Editing.
 
 [View Repository](https://github.com/tendtudo810-prog/Portfolio-Achilles)
+
+---
+
+## Contact
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/gabriel-aquiles-b8b054283/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-C9A45C?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/tendtudo810-prog" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-C9A45C?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" />
+  </a>
+  <a href="https://www.behance.net/gabrielaquiles/projects" target="_blank">
+    <img src="https://img.shields.io/badge/Behance-C9A45C?style=for-the-badge&logo=behance&logoColor=black" alt="Behance" />
+  </a>
+</p>
