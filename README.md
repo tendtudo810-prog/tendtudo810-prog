@@ -1,3 +1,63 @@
 <div align="center">
   <img src="./assets/Banner%20minimalista%20dourado%20com%20monograma%20e%20tipografia%20premium%20%281%29.png" width="100%" alt="Gabriel Aquiles">
 </div>
+
+## About Me
+
+I'm a developer and 3D artist passionate about building digital experiences that combine technology, creativity and visual design.
+
+I enjoy developing responsive websites, exploring modern interfaces and creating realistic 3D visualizations.
+
+- 💻 Focused on Front-End Development
+- 🎨 Interested in UI/UX and Web Design
+- 🖥️ Exploring 3D Modeling and Visualization
+- 🎬 Learning and working with Video Editing
+- 🚀 Always improving my skills through practical projects
+
+---
+
+## Tech Stack
+
+### Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,flask,mysql" />
+</p>
+
+### 3D & Creative
+<p>
+  <img src="https://skillicons.dev/icons?i=blender,ps" />
+</p>
+
+### Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=tendtudo810-prog&show_icons=true&theme=transparent&title_color=C9A45C&icon_color=C9A45C&text_color=FFFFFF&border_color=C9A45C&hide_border=false" />
+
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tendtudo810-prog&layout=compact&theme=transparent&title_color=C9A45C&text_color=FFFFFF&border_color=C9A45C" />
+</div>
+
+---
+
+## Featured Projects
+
+### 🏡 Arino Imóveis
+Real estate website developed for a local real estate business, featuring property listings and an administrative system.
+
+[View Repository](https://github.com/tendtudo810-prog/Arino-Imoveis)
+
+### 💻 Test Error Page
+A custom error page focused on interface design and front-end development.
+
+[View Repository](https://github.com/tendtudo810-prog/Test-Error-Page)
+
+### 🎨 Portfolio Achilles
+My personal portfolio showcasing projects in Front-End Development, 3D Art and Video Editing.
+
+[View Repository](https://github.com/tendtudo810-prog/Portfolio-Achilles)
